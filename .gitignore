@@ -1,0 +1,33 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables
+.env
+
+# Generated screenshots (regenerate via train_model.py)
+screenshots/eda/*.png
+
+# Keep model artifacts out of git if they get large; comment out to track them
+# models/*.pkl

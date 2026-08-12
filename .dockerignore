@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.venv/
+venv/
+env/
+.env
+screenshots/
+.streamlit/
+*.md
+.DS_Store
+.idea/
+.vscode/
